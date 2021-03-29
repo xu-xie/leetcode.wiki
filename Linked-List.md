@@ -1,0 +1,10 @@
+## Summary
+
+### Use dummy head
+### two pointers with n steps
+#### Ideas
+- Advance the first pointer by n + 1 steps
+- Advance both pointers step by step
+#### Problems
+- https://leetcode-cn.com/problems/remove-nth-node-from-end-of-list/
+### Fast slow pointers
