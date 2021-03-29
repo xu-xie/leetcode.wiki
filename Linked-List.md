@@ -8,4 +8,6 @@
 - Advance both pointers step by step
 #### Problems
 - https://leetcode-cn.com/problems/remove-nth-node-from-end-of-list/
+- https://leetcode-cn.com/problems/swap-nodes-in-pairs/submissions/
+- https://leetcode-cn.com/problems/swapping-nodes-in-a-linked-list/
 ### Fast slow pointers
