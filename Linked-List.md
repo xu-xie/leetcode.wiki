@@ -1,7 +1,7 @@
 ## Summary
 
 ### Use dummy head
-### two pointers with n steps
+### Two pointers with n steps
 #### Ideas
 - Advance the first pointer by n + 1 steps
 - Advance both pointers step by step
